@@ -19,6 +19,8 @@ finish-args:
   - --filesystem=xdg-download
   # Tray indicator
   - --talk-name=org.kde.StatusNotifierWatcher
+  # Force the Flutter software renderer
+  - --env=FLUTTER_LINUX_RENDERER=software
 build-options:
   append-path: /usr/lib/sdk/vala/bin
   prepend-ld-library-path: /usr/lib/sdk/vala/lib
