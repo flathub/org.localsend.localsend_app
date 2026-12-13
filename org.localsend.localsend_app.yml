@@ -110,8 +110,8 @@ modules:
       - type: file
         dest-filename: LocalSend.tar.gz
         only-arches: [x86_64]
-        url: https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-x86-64.tar.gz
-        sha256: b62c6a53d3b4a5e3b02b426040af806f9ff7bd8bf971c4ea1cc157c383233ea3
+        url: https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-x86-64.tar.gz
+        sha256: da61fe11af4ce680082206cd8b59dcad214a960dd2336956fea04a7145b8a28e
         x-checker-data:
           type: anitya
           project-id: 324117
@@ -120,8 +120,8 @@ modules:
       - type: file
         dest-filename: LocalSend.tar.gz
         only-arches: [aarch64]
-        url: https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0-linux-arm-64.tar.gz
-        sha256: 33100c9633200ee4619d3846db75ce1a1a161cc97395a54416bc17625449a534
+        url: https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-linux-arm-64.tar.gz
+        sha256: 1a264c9a762c039803fbf422f57a93448cc4ebf0a58a69dda87e652de6bf34d0
         x-checker-data:
           type: anitya
           project-id: 324117
