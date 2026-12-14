@@ -53,6 +53,9 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="1.19.1" date="2026-11-24">
+      <url>https://github.com/localsend/localsend/releases/tag/v1.19.1</url>
+    </release>
     <release version="1.19.0" date="2026-11-24"/>
     <release version="1.18.2" date="2026-08-21"/>
     <release version="1.18.0" date="2026-08-10"/>
