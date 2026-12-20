@@ -6,17 +6,22 @@
   <project_license>Apache-2.0</project_license>
   
   <name>LocalSend</name>
+  <name xml:lang="uz">LocalSend</name>
   <summary>Share files to nearby devices</summary>
+  <summary xml:lang="uz">Yaqin atrofdagi qurilmalarga fayllarni ulaşing</summary>
 
   <developer id="org.localsend">
     <name>Tien Do Nam</name>
+    <name xml:lang="uz">Tien Do Nam</name>
   </developer>
 
   <description>
     <p>This app allows you to send files and messages over the local LAN network.</p>
+    <p xml:lang="uz">Bu ilova mahalliy tarmoq (LAN) orqali fayllar va xabarlar yuboriş imkonini beradi.</p>
 
     <p>In contrast to most alternatives, no external servers are needed.
       Everything happens locally in the wifi network.</p>
+    <p xml:lang="uz">Aksariyat muqobil variantlardan farqli ölaroq, taşqi serverlar talab qilinmaydi. Barçasi maqalliy miqyosda Wi-Fi tarmoği içida amalga oşiriladi.</p>
 
   </description>
 
@@ -42,14 +47,17 @@
     <screenshot type="default">
       <image xml:space="preserve">https://raw.githubusercontent.com/flathub/org.localsend.localsend_app/refs/heads/master/Media/Receive.png</image>
       <caption>Receiving interface</caption>
+      <caption xml:lang="uz">Qabul qiliş interfeysi</caption>
     </screenshot>
     <screenshot>
       <image xml:space="preserve">https://raw.githubusercontent.com/flathub/org.localsend.localsend_app/refs/heads/master/Media/send.png</image>
       <caption>Sending interface</caption>
+      <caption xml:lang="uz">Yuboriş interfeysi</caption>
     </screenshot>
     <screenshot>
       <image xml:space="preserve">https://raw.githubusercontent.com/flathub/org.localsend.localsend_app/refs/heads/master/Media/settings.png</image>
       <caption>Settings interface</caption>
+      <caption xml:lang="uz">Sozlamalar interfeysi</caption>
     </screenshot>
   </screenshots>
   <releases>
