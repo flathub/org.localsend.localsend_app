@@ -83,6 +83,15 @@ modules:
             url: https://launchpad.net/libdbusmenu/16.04/16.04.0/+download/libdbusmenu-16.04.0.tar.gz
             sha256: b9cc4a2acd74509435892823607d966d424bd9ad5d0b00938f27240a1bfa878a
 
+  # Temporary workaround for #87; remove once LocalSend ships a Flutter version containing google/skia@7888148c77.
+  - name: fontconfig-reject-woff
+    buildsystem: simple
+    build-commands:
+      - install -Dm644 reject-woff.conf /app/etc/fonts/local.conf
+    sources:
+      - type: file
+        path: reject-woff.conf
+
   - name: localsend
     buildsystem: simple
     build-commands:
